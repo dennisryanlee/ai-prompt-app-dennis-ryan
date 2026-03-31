@@ -1,0 +1,18 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+body {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+/* Custom scrollbar for chat history */
+.chat-history {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+/* Response bubble tweaking */
+.response-box {
+  background-color: #ffffff;
+  border-left: 4px solid #0d6efd;
+}
